@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="200" viewBox="0 0 1280 200" role="img" aria-labelledby="t d"><title id="t">Connected systems and layered architecture</title><desc id="d">Abstract header: three stacked architecture layers feeding a network of connected systems that converge on a single delivery point.</desc>
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".09"/></pattern></defs>
+<rect x="1" y="1" width="1278" height="198" rx="12" fill="#0F1B2D" stroke="#2A3B52" stroke-width="1.5"/><rect x="1" y="1" width="1278" height="198" rx="12" fill="url(#g)"/>
+<rect x="56" y="48" width="200" height="24" rx="4" fill="#2F6F9F"/>
+<rect x="76" y="88" width="200" height="24" rx="4" fill="#3A4A5E"/>
+<rect x="96" y="128" width="200" height="24" rx="4" fill="none" stroke="#1F8A8A" stroke-width="2"/>
+<g fill="none" stroke="#4C6A8A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M256 60H400V100"/><path d="M276 100H400"/><path d="M296 140H400V100"/>
+<path d="M400 100H560V70H700"/><path d="M560 100V130H700"/>
+<path d="M700 70H840V100H980"/><path d="M700 130H840V100"/>
+<path d="M840 100V40H920"/><path d="M840 100V160H920"/>
+<path d="M980 100H1160" stroke="#1F8A8A"/>
+</g>
+<g fill="#0F1B2D" stroke="#2F6F9F" stroke-width="2.5">
+<rect x="393" y="92" width="14" height="14" rx="3" fill="#2F6F9F"/>
+<rect x="693" y="63" width="14" height="14" rx="3"/><rect x="693" y="123" width="14" height="14" rx="3"/>
+<rect x="973" y="93" width="14" height="14" rx="3" fill="#2F6F9F"/>
+<rect x="913" y="33" width="14" height="14" rx="3"/><rect x="913" y="153" width="14" height="14" rx="3"/>
+</g>
+<circle cx="1176" cy="100" r="16" fill="none" stroke="#1F8A8A" stroke-width="2.5"/><circle cx="1176" cy="100" r="6" fill="#1F8A8A"/>
+<path d="M1204 88l12 12-12 12" fill="none" stroke="#1F8A8A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
